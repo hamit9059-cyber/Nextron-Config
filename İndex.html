@@ -1,0 +1,30 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nextron Config</title>
+<style>
+    body { background-color: #121212; color: #fff; font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+    h1 { margin-bottom: 20px; }
+    p { margin-bottom: 40px; }
+    a { display: inline-block; padding: 15px 30px; background-color: #ff3b3f; color: #fff; text-decoration: none; font-size: 18px; border-radius: 10px; }
+    a:hover { background-color: #e63235; }
+</style>
+</head>
+<body>
+
+<h1>Nextron Config</h1>
+<p>Dosyanı indirmek için aşağıdaki butona tıkla:</p>
+<a id="downloadBtn" href="#" target="_blank">İndir</a>
+
+<script>
+    // LokalStorage'den kaydedilmiş linki al, yoksa default link
+    const defaultLink = "https://example.com/dosya.zip";
+    const savedLink = localStorage.getItem("downloadLink") || defaultLink;
+    document.getElementById("downloadBtn").href = savedLink;
+</script>
+
+</body>
+</html>
